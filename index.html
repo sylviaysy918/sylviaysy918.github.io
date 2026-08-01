@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sylvia Yang — Profile</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      background: #ece3d9;
+      color: #5a534d;
+      line-height: 1.75;
+      font-size: 1.02rem;
+    }
+    header {
+      background: linear-gradient(150deg, #9db38c 0%, #b9ad9d 55%, #d8a9a4 100%);
+      color: #faf7f1;
+      text-align: center;
+      padding: 4.5rem 1rem;
+      letter-spacing: 0.05em;
+    }
+    header .tagline {
+      font-style: italic;
+      opacity: 0.92;
+      margin-top: 0.6rem;
+      font-size: 1.15rem;
+    }
+    header .divider {
+      width: 70px;
+      height: 2px;
+      background: #faf7f1;
+      opacity: 0.7;
+      margin: 1.1rem auto 0;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+    }
+    main { max-width: 780px; margin: 0 auto; padding: 2.5rem 1rem; }
+    section {
+      background: #faf5ee;
+      border-radius: 14px;
+      padding: 2rem;
+      margin-bottom: 1.75rem;
+      box-shadow: 0 4px 18px rgba(90, 83, 77, 0.08);
+      border-top: 3px solid transparent;
+      border-image: linear-gradient(90deg, #9db38c, #d8a9a4) 1;
+    }
+    h2 {
+      color: #7d8f6d;
+      font-size: 1.35rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+    }
+    h2::after {
+      content: "";
+      display: block;
+      width: 48px;
+      height: 2px;
+      background: linear-gradient(90deg, #9db38c, #d8a9a4);
+      margin-top: 0.45rem;
+    }
+    p { color: #6b6158; }
+    .chips { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.4rem; }
+    .chip {
+      padding: 0.4rem 1.1rem;
+      border-radius: 22px;
+      font-size: 0.95rem;
+      border: 1px solid;
+      letter-spacing: 0.04em;
+    }
+    .chip.pink { background: #f2e3de; border-color: #d8a9a4; color: #a5716b; }
+    .chip.green { background: #e4e9dc; border-color: #9db38c; color: #6f8260; }
+    .chip span {
+      display: block;
+      font-size: 0.78rem;
+      opacity: 0.75;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .list { margin-top: 0.5rem; }
+    .item {
+      position: relative;
+      padding: 0.9rem 0 0.9rem 1.6rem;
+      border-bottom: 1px dashed #e2d5cc;
+    }
+    .item:last-child { border-bottom: none; }
+    .item::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 1.35rem;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #9db38c;
+      box-shadow: 3px 0 0 -1px #d8a9a4;
+    }
+    .item h3 { font-size: 1.08rem; font-weight: 600; color: #5a534d; }
+    .item p { font-size: 0.98rem; margin-top: 0.15rem; }
+    .contact { display: flex; gap: 0.9rem; flex-wrap: wrap; justify-content: center; margin-top: 0.5rem; }
+    .contact a {
+      color: #a5716b;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      padding: 0.55rem 1.3rem;
+      border: 2px solid #a5716b;
+      border-radius: 26px;
+      transition: all 0.25s ease;
+    }
+    .contact a:hover { background: #a5716b; color: #faf5ee; transform: translateY(-2px); }
+    footer {
+      text-align: center;
+      padding: 2rem 1rem 2.5rem;
+      color: #b3a49c;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SYLVIA YANG</h1>
+    <p class="tagline">High school student &middot; Aspiring biomedical sciences researcher</p>
+    <div class="divider"></div>
+  </header>
+
+  <main>
+    <section>
+      <h2>About</h2>
+      <p>
+        I'm Sylvia Yang, a high school student planning to pursue biomedical sciences at
+        university. I'm fluent in English and Chinese, and conversational in Spanish. Beyond
+        the lab and the classroom, I'm a qualified CSIA Level 1 ski instructor and hold a
+        diploma in piano.
+      </p>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <div class="chips">
+        <span class="chip green">English<span>Fluent</span></span>
+        <span class="chip green">Chinese<span>Fluent</span></span>
+        <span class="chip pink">Spanish<span>Conversational</span></span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Highlights</h2>
+      <div class="list">
+        <div class="item">
+          <h3>Co-author — Research Paper</h3>
+          <p>Performance Enhancement of High-Chlorine Metallurgical Wastewater Treatment</p>
+        </div>
+        <div class="item">
+          <h3>CSIA Level 1 Ski Instructor</h3>
+          <p>Certified by the Canadian Ski Instructors' Alliance</p>
+        </div>
+        <div class="item">
+          <h3>Diploma in Piano</h3>
+          <p>Formal music qualification</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <div class="contact">
+        <a href="mailto:sylviashaoya09@outlook.com">Email</a>
+        <a href="https://github.com/sylviaysy918" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Sylvia Yang</footer>
+</body>
+</html>
